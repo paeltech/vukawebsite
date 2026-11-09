@@ -1,6 +1,6 @@
 export const thesisPage = {
-  header: { eyebrow: 'Our thesis', headline: 'AI changes the build. The market still decides.' },
-  summary: 'Vuka’s AI-native studio thesis: combine AI product development, local market knowledge and operating capacity to build companies for East Africa. Explore the thinking behind the approach.',
+  header: { eyebrow: 'Our thesis', headline: 'Ambition needs the capacity to act.' },
+  summary: 'Vuka’s venture studio thesis: bring market knowledge, product development, technology, and operating capacity together to build companies that can thrive under real constraints.',
   essaysLabel: 'Essays',
   emptyState: 'Our essays will appear here as they are published.',
 } as const;
@@ -8,8 +8,8 @@ export const thesisPage = {
 export const journalPage = {
   header: {
     eyebrow: 'Studio journal',
-    headline: 'Notes from an AI-native build.',
-    subcopy: 'Products, AI systems and the work of building companies in East African markets. Explore the decisions and questions behind the studio’s work.',
+    headline: 'Lessons from the work.',
+    subcopy: 'Observations on products, technology, and company building, grounded in East African experience and relevant to demanding markets beyond it.',
   },
   thesisLink: { label: 'Read our thesis', href: '/our-thesis' },
   emptyState: 'Studio notes will appear here as they are published.',

@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: 'vuka.',
-  title: "vuka. · AI-native venture studio in East Africa",
+  title: "vuka. · Ventures built for demanding markets",
   description:
-    'Vuka is an AI-native venture studio in East Africa. We co-build companies with AI at the core of their products and operations, grounded in local market insight.',
+    'Grounded in East African experience, Vuka co-builds ventures for demanding markets, combining customer insight, technology, commercial expertise, and hands-on execution.',
   url: 'https://vukaventures.co',
   email: 'hello@vukaventures.co',
   location: 'Dar es Salaam, East Africa',

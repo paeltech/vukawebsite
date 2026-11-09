@@ -122,12 +122,12 @@ The $100 Problem essay documents the infrastructure access gap — why credits e
 Hakiki — product traceability built for the Tanzanian market — is operational proof that the studio model produces companies still running, not demo-day graduates.`,
     faqs: [
   {
-    "question": "What makes Vuka an AI-native studio?",
-    "answer": "We consider AI in the product, the build process and the way the company operates from the outset. That can include model-powered features and AI-assisted workflows. Each use needs a clear purpose, a way to evaluate performance and someone accountable for the outcome."
+    "question": "What does Vuka bring as a co-building partner?",
+    "answer": "We work alongside you on product development, technology, commercial decisions, and operating systems. These capabilities are developed together around the customer, the available resources, and the economics of the venture."
   },
   {
-    "question": "Do I need AI expertise to work with Vuka?",
-    "answer": "You need to understand the customer problem and be ready to build. Bring the evidence and market access you have. We work through the product and technical choices together."
+    "question": "What should I bring to the first conversation?",
+    "answer": "Bring your understanding of the problem, what customers have told you, and the market access you have. We will explore the evidence, the work ahead, and whether there is a good fit for a shared build."
   },
   {
     "question": "Does every idea need to use AI?",
@@ -195,8 +195,8 @@ You need a co-builder with skin in the game — not a retainer.`,
 Hakiki demonstrates delivery at regulatory scale — a co-built venture operational across Tanzania's food and agricultural supply chain.`,
     faqs: [
   {
-    "question": "Where does AI fit in a corporate venture?",
-    "answer": "We look at the customer problem, the expertise your organisation holds and the data it has permission to use. The opportunity may be an AI-powered product, a different cost of delivery or an operating model that makes a new business viable."
+    "question": "How do you identify a corporate venture opportunity?",
+    "answer": "We examine customer needs alongside your expertise, relationships, distribution, and assets. An opportunity needs a clear source of value, a reachable market, and economics that support a standalone business."
   },
   {
     "question": "What happens to our IP and data?",
@@ -321,22 +321,22 @@ There are approximately 50 venture studios operating across the entire African c
       'Sector focus mapped to DFI deployment mandates',
       'Operational portfolio ventures — not pitch-stage pipeline',
     ],
-    engagement: "Vuka is a founding-stage studio. The conversation is about the capacity, governance and capital required to develop its AI-native venture-building approach.\n\nStudio-level backing covers venture selection, operating resources, reporting and pipeline development. Current capabilities and planned expansion are considered separately during due diligence.",
+    engagement: "Vuka is a founding-stage studio. The conversation is about the capacity, governance and capital required to develop its venture-building approach.\n\nStudio-level backing covers venture selection, operating resources, reporting and pipeline development. Current capabilities and planned expansion are considered separately during due diligence.",
     proof: `The Venture Engines essay is the universal founding argument — subject to rebuttal, named institutions, specific mechanisms. Paul Mandele brings a decade of East African ecosystem operation. Sector focus maps to IFC, UKAID, African Development Bank, and GIZ deployment mandates.
 
 Hakiki is the first portfolio venture — operational, established, and documented.`,
     faqs: [
   {
-    "question": "What is the AI-native investment thesis?",
-    "answer": "AI may expand what small teams can build and operate. Our thesis is that this capability, combined with local market knowledge and customer access, can create opportunities for new businesses in East Africa. Each opportunity still needs evidence of demand and viable economics."
+    "question": "What is the venture studio thesis?",
+    "answer": "People with deep market knowledge often need additional capacity to turn an opportunity into a company. Our thesis brings product development, technology, commercial expertise, and operating support into a shared build, with investment guided by customer evidence and viable economics."
   },
   {
     "question": "What evidence should investors assess?",
     "answer": "Assess current work and capacity, customer evidence, data access, evaluation methods and the cost of delivering the product. The studio thesis and planned pipeline should be assessed separately from completed venture outcomes."
   },
   {
-    "question": "Is Hakiki an AI venture?",
-    "answer": "Hakiki is product traceability and anti-counterfeit technology developed for Tanzania. We present it as experience in building for local operating conditions, without claiming AI capabilities that have not been documented."
+    "question": "What does Hakiki demonstrate about the approach?",
+    "answer": "Hakiki connects product traceability with SMS verification in Tanzania. It demonstrates how access, connectivity, and the needs of businesses and regulators can shape the same product."
   }
 ],
     pathways: [{ label: 'Read the founding thesis', href: '/our-thesis' }],

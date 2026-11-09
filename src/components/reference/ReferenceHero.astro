@@ -3,6 +3,8 @@ import Button from '@/components/ui/Button.astro';
 interface Props {
   eyebrow: string;
   headline: string;
+  highlight?: string;
+  rotatingWords?: readonly string[];
   subcopy?: string;
   lead?: string;
   body?: string;
@@ -12,14 +14,21 @@ interface Props {
   secondaryHref?: string;
   home?: boolean;
 }
-const { eyebrow, headline, subcopy, lead, body, cta, href = '/work-with-us', secondary, secondaryHref = '/what-we-do', home = false } = Astro.props;
+const { eyebrow, headline, highlight, rotatingWords, subcopy, lead, body, cta, href = '/work-with-us', secondary, secondaryHref = '/what-we-do', home = false } = Astro.props;
 const lines = headline.split('\n');
+const accent = highlight ?? (!home && headline.includes('. ') ? headline.slice(headline.lastIndexOf('. ') + 2) : undefined);
 ---
 <header class:list={['reference-hero', home && 'reference-hero--home']}>
   {home && <img src="/assets/home-hero.png" width="1080" height="1350" fetchpriority="high" class="reference-hero-mark" alt="" aria-hidden="true" />}
   <div class="reference-hero-heading">
     <p class="reference-label">{eyebrow}</p>
-    <h1>{home ? lines.map(line => <span class="reference-hero-line">{line.split(/(AI-native)/).map(part => part === 'AI-native' ? <span class="reference-nowrap">{part}</span> : part)}</span>) : headline.replace(/\s*\n\s*/g, ' ')}</h1>
+    <h1>{rotatingWords?.length && highlight && headline.includes(highlight) ? <>
+      <span class="sr-only">{headline}</span>
+      <span class="reference-typewriter-heading" aria-hidden="true">
+        <span class="reference-typewriter-intro">{headline.slice(0, headline.indexOf(highlight)).trim()}</span>
+        <span class="reference-typewriter-outcome"><span class="reference-hero-highlight reference-typewriter" data-typewriter-words={JSON.stringify(rotatingWords)}>{rotatingWords[0]}</span><span class="reference-typewriter-suffix">{headline.slice(headline.indexOf(highlight) + highlight.length)}</span></span>
+      </span>
+    </> : accent && headline.includes(accent) ? <>{headline.slice(0, headline.indexOf(accent))}<span class="reference-hero-highlight">{accent}</span>{headline.slice(headline.indexOf(accent) + accent.length)}</> : home ? lines.map(line => <span class="reference-hero-line">{line.split(/(AI-native)/).map(part => part === 'AI-native' ? <span class="reference-nowrap">{part}</span> : part)}</span>) : headline.replace(/\s*\n\s*/g, ' ')}</h1>
   </div>
   <div class="reference-hero-copy">
     {(lead || subcopy) && <p class="reference-hero-lead">{lead || subcopy}</p>}
@@ -27,3 +36,50 @@ const lines = headline.split('\n');
     {cta && <div class="reference-actions"><Button href={href} size="lg">{cta} {!cta.includes('↗') && <span aria-hidden="true">↗</span>}</Button>{secondary && <Button href={secondaryHref} variant="secondary" size="lg">{secondary}</Button>}</div>}
   </div>
 </header>
+
+<script>
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let stopTypewriters = () => {};
+
+  function initTypewriters() {
+    stopTypewriters();
+    const cleanups: (() => void)[] = [];
+    document.querySelectorAll<HTMLElement>('[data-typewriter-words]').forEach(element => {
+      const words: string[] = JSON.parse(element.dataset.typewriterWords || '[]');
+      if (!words.length) return;
+      element.textContent = words[0];
+      if (motionPreference.matches || words.length < 2) return;
+      let index = 0;
+      let length = words[0].length;
+      let deleting = true;
+      let timer: ReturnType<typeof setTimeout>;
+      const tick = () => {
+        if (document.hidden) {
+          timer = setTimeout(tick, 500);
+          return;
+        }
+        const word = words[index];
+        length += deleting ? -1 : 1;
+        element.textContent = word.slice(0, length);
+        let delay = deleting ? 45 : 85;
+        if (deleting && length === 0) {
+          index = (index + 1) % words.length;
+          deleting = false;
+          delay = 180;
+        } else if (!deleting && length === word.length) {
+          deleting = true;
+          delay = 2200;
+        }
+        timer = setTimeout(tick, delay);
+      };
+      timer = setTimeout(tick, 2200);
+      cleanups.push(() => clearTimeout(timer));
+    });
+    stopTypewriters = () => cleanups.forEach(cleanup => cleanup());
+  }
+
+  initTypewriters();
+  document.addEventListener('astro:page-load', initTypewriters);
+  document.addEventListener('astro:before-swap', () => stopTypewriters());
+  motionPreference.addEventListener('change', initTypewriters);
+</script>

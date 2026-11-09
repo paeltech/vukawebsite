@@ -18,7 +18,7 @@ const buildLinks = [
 <footer class="site-footer reference-footer">
   <Container>
     <div class="reference-footer-grid">
-      <div class="footer-brand"><Wordmark variant="parchment" /><p>AI-native venture studio.<br />Dar es Salaam, East Africa.</p></div>
+      <div class="footer-brand"><Wordmark variant="parchment" /><p>Building ventures for demanding markets.<br />Dar es Salaam, East Africa.</p></div>
       <nav aria-label="Studio"><h2>Studio</h2>{studioLinks.map(link => <a href={link.href}>{link.label}</a>)}</nav>
       <nav aria-label="Build with us"><h2>Build with us</h2>{buildLinks.map(link => <a href={link.href}>{link.label}</a>)}</nav>
       <div class="footer-contact"><h2>Get in touch</h2><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a><a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>

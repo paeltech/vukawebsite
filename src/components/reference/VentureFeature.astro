@@ -1,14 +1,14 @@
 ---
 import { referenceCopy } from '@/data/copy/reference';
 import { getFeaturedPortfolio } from '@/lib/portfolio';
-interface Props { portfolioPage?: boolean; related?: boolean; }
-const { portfolioPage = false, related = false } = Astro.props;
+interface Props { portfolioPage?: boolean; related?: boolean; hideHeading?: boolean; }
+const { portfolioPage = false, related = false, hideHeading = false } = Astro.props;
 const venture = await getFeaturedPortfolio();
 const copy = referenceCopy.home.portfolio;
 const Heading = portfolioPage ? 'h1' : 'h2';
 ---
 {venture && <div class="reference-venture">
-  {!related && <div class="reference-venture-heading"><div><p class="reference-label">{copy.label}</p><Heading class="reference-h2">{copy.headline}</Heading></div></div>}
+  {!related && !hideHeading && <div class="reference-venture-heading"><div><p class="reference-label">{copy.label}</p><Heading class="reference-h2">{copy.headline}</Heading></div></div>}
   <article class="venture-summary">
     <a href="/portfolio/hakiki" class="venture-summary-logo" aria-label="Read the Hakiki product story"><img src={venture.data.logo} width="300" height="112" alt="Hakiki" loading="lazy" /></a>
     <div class="venture-summary-copy">

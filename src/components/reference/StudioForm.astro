@@ -23,7 +23,6 @@ const selects = talent ? [
 ---
 <div data-studio-form data-email={siteConfig.email} data-type-map={JSON.stringify(enquiryTypeMap)}>
   <form method="POST" action={endpoint || `mailto:${siteConfig.email}`} data-endpoint={endpoint || ''} enctype={endpoint ? undefined : 'text/plain'} class="reference-form">
-    {!endpoint && <p class="reference-form-note">Share a few details below. We’ll open an email draft for you to review and send from your email app.</p>}
     <input type="hidden" name="_subject" value={talent ? 'Vuka join team interest' : 'Vuka enquiry'} />
     {fields.map(field => <div><label for={`${prefix}-${field.name}`}>{field.label}</label><input id={`${prefix}-${field.name}`} name={field.name} type={field.type} placeholder={field.placeholder} required={field.required} autocomplete={field.name === 'name' ? 'name' : field.name === 'email' ? 'email' : 'organization'} /></div>)}
     {selects.map(field => <div><label for={`${prefix}-${field.name}`}>{field.label}</label><select id={`${prefix}-${field.name}`} name={field.name} required><option value="" selected disabled>{field.placeholder}</option>{field.options.map(option => <option value={option}>{option}</option>)}</select></div>)}

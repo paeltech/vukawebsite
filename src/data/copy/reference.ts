@@ -1,10 +1,10 @@
-// AI-native studio copy, edited for clear hierarchy and natural responsive wrapping.
+// Vuka website copy: shared execution, market understanding, and ventures built to endure.
 export const referenceCopy = {
   "home": {
     "hero": {
-      "eyebrow": "AI-native venture studio · East Africa",
-      "headline": "Local insight.\nAI-native ventures.",
-      "lead": "We partner with founders and institutions to build AI-native companies for East Africa.",
+      "eyebrow": "AFRICAN VENTURE STUDIO",
+      "headline": "From bold ideas to scalable ventures.",
+      "lead": "Grounded in East African experience, we co-build ventures designed to thrive where resources are limited and markets are demanding, combining local insight, technology, and hands-on execution.",
       "body": "",
       "primary": "Build with Vuka",
       "secondary": "How we build"
@@ -19,84 +19,84 @@ export const referenceCopy = {
     },
     "partners": {
       "label": "Who we work with",
-      "headline": "Find your way to build.",
+      "headline": "Bring your advantage. Build what comes next.",
       "rows": [
         {
-          "title": "For founders",
-          "headline": "Turn market knowledge into a company.",
-          "body": "Build an AI-native product and business with a studio partner from the start.",
+          "title": "For Founders",
+          "headline": "Your insight. A company to build.",
+          "body": "You understand the customer and see a better way. We work beside you to test demand, develop the product, and establish a business that can deliver with the resources available.",
           "cta": "Build your venture ↗"
         },
         {
-          "title": "For corporations",
-          "headline": "Build beyond the core business.",
-          "body": "Turn your expertise, customer access and usable data into a standalone venture.",
-          "cta": "Explore a corporate venture ↗"
+          "title": "For Corporates",
+          "headline": "Turn your advantage into your next venture.",
+          "body": "Your industry knowledge, customer relationships, and distribution give you a head start. We help uncover new sources of value and build ventures with the focus, operating model, and economics to stand on their own.",
+          "cta": "Explore corporate ventures ↗"
         },
         {
-          "title": "For government and institutions",
-          "headline": "Make public services work better.",
-          "body": "Build digital services with practical AI, human oversight and a clear handover plan.",
-          "cta": "Explore public-sector delivery ↗"
+          "title": "For Governments & Institutions",
+          "headline": "Make progress that lasts beyond the project.",
+          "body": "Public value depends on what people can use and institutions can sustain. We combine service design, engineering, and practical AI with the workflows, budgets, and internal capabilities needed for lasting delivery.",
+          "cta": "Explore institutional partnerships ↗"
         },
         {
-          "title": "For investors and development partners",
-          "headline": "Back the capacity to build.",
-          "body": "Explore the studio thesis, current stage and the resources the next phase requires.",
-          "cta": "Explore studio investment ↗"
+          "title": "For Investors & Development Partners",
+          "headline": "Put ambition on stronger foundations.",
+          "body": "Execution shapes both impact and investment potential. As we establish the studio, we're seeking partners who share our conviction that ventures need technical depth, commercial discipline, and close knowledge of the markets they serve.",
+          "cta": "Partner with Vuka ↗"
         }
       ]
     },
     "services": {
-      "label": "What we do",
-      "headline": "The team behind the company.",
+      "label": "The work behind the venture",
+      "headline": "Build the product. Strengthen the business.",
       "cards": [
         {
           "label": "01 / Opportunity",
-          "title": "Find the market.",
-          "body": "Test the customer problem, demand and willingness to pay. Establish where AI makes the business case stronger."
+          "title": "Find the opening.",
+          "body": "Understand the customer, existing alternatives, and willingness to pay. Test whether a clear need can support a viable business before committing to the build."
         },
         {
           "label": "02 / Product",
-          "title": "Build what people need.",
-          "body": "Design and develop the product. Evaluate AI on real tasks, including quality, cost and the consequences of errors."
+          "title": "Make usefulness the advantage.",
+          "body": "Design around people's devices, connectivity, and habits. Bring engineering and AI to the problems where they improve the experience and make delivery more affordable."
         },
         {
           "label": "03 / Operations",
-          "title": "Make the business work.",
-          "body": "Set up the workflows, responsibilities and systems the company needs, with AI where it improves the work."
+          "title": "Give the venture staying power.",
+          "body": "Put responsibilities, financial controls, governance, and day-to-day systems in place early. Build an organisation that can deliver reliably without unnecessary overhead."
         },
         {
           "label": "04 / Commercial",
-          "title": "Reach paying customers.",
-          "body": "Work through pricing, distribution and adoption. Improve the product and economics with evidence from the market."
+          "title": "Find a route to repeatable revenue.",
+          "body": "Develop pricing customers can afford, distribution that reaches them, and margins that support the company. Use sales evidence to decide where growth makes sense."
         }
       ],
       "cta": "Explore our approach ↗"
     },
     "process": {
-      "label": "How we work",
-      "headline": "Four stages. One shared build.",
+      "label": "Our approach",
+      "headline": "Earn the confidence to go further.",
       "steps": [
         {
           "title": "Discover",
-          "body": "Understand the customer, test demand and define the business case."
+          "body": "Speak with customers and map the buying journey. Understand the practical barriers, available resources, and assumptions that could change the case for building."
         },
         {
           "title": "Prove",
-          "body": "Build the smallest useful product. Test performance, value and cost."
+          "body": "Build the simplest useful version and test it in everyday conditions. Look for adoption, willingness to pay, and a cost of delivery the business can support."
         },
         {
           "title": "Launch",
-          "body": "Reach customers and establish the team and workflows to serve them."
+          "body": "Bring the product to market with a clear route to customers. Establish the team, supplier relationships, and financial routines needed to serve them well."
         },
         {
-          "title": "Improve",
-          "body": "Learn from real use. Refine the product and grow from what works."
+          "title": "Grow",
+          "body": "Learn from customer behaviour and operating results. Improve retention, reliability, and margins before extending into new segments or markets."
         }
       ],
-      "body": "Each stage earns the next through evidence.",
-      "cta": "Bring us your opportunity ↗"
+      "body": "Commit resources as the evidence grows.",
+      "cta": "Discuss your opportunity ↗"
     },
     "difference": {
       "label": "The studio model",
@@ -124,8 +124,8 @@ export const referenceCopy = {
       "cta": "Meet the studio ↗"
     },
     "portfolio": {
-      "label": "Portfolio",
-      "headline": "Work in the market.",
+      "label": "OUR EXPERIENCE",
+      "headline": "Local understanding. Practical innovation.",
       "intro": "Hakiki: product traceability and authentication built for Tanzanian operating conditions.",
       "title": "Hakiki",
       "tagline": "Building trust through product authentication.",
@@ -154,18 +154,18 @@ export const referenceCopy = {
     }
   },
   "closing": {
-    "label": "Build with Vuka",
-    "headline": "Bring your next opportunity.",
-    "body": "Tell us the problem you see, who it affects and what you have learned so far.",
+    "label": "Let's build",
+    "headline": "You see the possibility. Let's explore the build.",
+    "body": "Bring the customer need, industry challenge, or public mandate you know deserves a closer look. Let's work out what it would take to build around it.",
     "cta": "Start a conversation ↗"
   },
   "pages": {
     "services": {
       "header": {
-        "eyebrow": "How we build",
-        "headline": "From insight to operating company.",
-        "subcopy": "Product, engineering and commercial execution in one studio partnership.",
-        "cta": "Discuss your opportunity ↗"
+        "eyebrow": "What we do",
+        "headline": "Built for the market. Ready for what comes next.",
+        "subcopy": "We bring product, technology, commercial strategy, and operations into one shared build, shaping the venture around its customers and the conditions it has to work in.",
+        "cta": "Explore a build with Vuka ↗"
       },
       "pathways": {
         "label": "Build pathways",
@@ -173,22 +173,22 @@ export const referenceCopy = {
         "rows": [
           {
             "title": "Studio Origination",
-            "body": "Join as a domain co-founder around an AI-native opportunity developed by the studio.",
+            "body": "Co-found around an opportunity researched by the studio. Bring the sector knowledge and customer relationships to help prove the case.",
             "cta": "Explore origination ↗"
           },
           {
             "title": "Founder-in-Residence",
-            "body": "Bring your market insight and build an AI-native business with a studio partner.",
+            "body": "Bring an opportunity you understand. Work alongside us to develop the product, reach customers, and establish the company.",
             "cta": "Explore the residency ↗"
           },
           {
             "title": "Corporate Spinout",
-            "body": "Turn your organisation’s expertise, data and customer access into a new venture.",
+            "body": "Build a new business from the advantages you already hold, with the focus and structure to operate beyond the core.",
             "cta": "Explore spinouts ↗"
           },
           {
             "title": "Government Innovation",
-            "body": "Build a useful public service, with AI scoped to the task and people accountable for delivery.",
+            "body": "Develop a digital service around citizen needs, available resources, and a clear plan for institutional ownership.",
             "cta": "Explore public-sector delivery ↗"
           }
         ]
@@ -197,50 +197,50 @@ export const referenceCopy = {
     "partners": {
       "header": {
         "eyebrow": "Who we work with",
-        "headline": "A shared build. Different starting points.",
-        "subcopy": "Bring your market knowledge, institutional mandate or investment perspective. Find the right partnership below."
+        "headline": "Different strengths. A shared ambition.",
+        "subcopy": "Market knowledge, industry reach, public purpose, or investment capital. Bring what you know and explore what we could build together."
       },
       "technology": {
         "label": "Technology partners",
-        "headline": "Better access. More useful adoption.",
-        "title": "Bring AI tools closer to the work.",
-        "body": "We are developing partnerships to help qualifying ventures access AI models, compute and development tools. The work includes choosing the right tools, supporting adoption and understanding what they cost to operate. Access depends on confirmed arrangements and programme eligibility.",
+        "headline": "Good tools need a path into everyday use.",
+        "title": "Help ventures put technology to work.",
+        "body": "We are developing partnerships around cloud infrastructure, AI, and development tools. Together, we can help qualifying ventures choose, integrate, and use technology within their budgets. Access depends on confirmed arrangements and programme eligibility.",
         "cta": "Explore a technology partnership ↗"
       }
     },
     "studio": {
       "header": {
-        "eyebrow": "AI-native venture studio · Dar es Salaam",
-        "headline": "Built here. Looking ahead.",
-        "subcopy": "An AI-native venture studio in Dar es Salaam, combining East African operating experience with new ways to build companies.",
+        "eyebrow": "The studio · Dar es Salaam",
+        "headline": "Close to the market. Committed to the build.",
+        "subcopy": "Vuka brings East African operating experience to a wider challenge: building ventures that can grow where resources are stretched and conditions rarely follow the plan.",
         "cta": "Build with the studio ↗"
       },
       "feature": {
-        "label": "Our studio · Dar es Salaam",
-        "headline": "Close to the market. Committed to the build.",
-        "body": "Language, connectivity, customer habits and trust shape what works here. We bring that local context to the product, the business model and the route to market.",
-        "cta": "Explore our work ↗"
+        "label": "Why Vuka",
+        "headline": "Experience belongs inside the build.",
+        "body": "A promising product still needs customers, distribution, and a company that can deliver it. We started Vuka to work on those pieces together, alongside people who know their markets and see an opportunity worth pursuing.",
+        "cta": "See our work ↗"
       },
       "founder": {
         "label": "Founder · Venture builder",
         "headline": "Paul Mandele",
-        "body": "Paul’s work spans company building, innovation hubs, accelerator programmes and corporate ventures across East Africa. Vuka brings that operating experience to a new question: what can founders build when AI becomes part of the company’s foundations?"
+        "body": "Paul’s work spans company building, innovation hubs, accelerator programmes, and corporate ventures across East Africa. That experience shaped Vuka’s purpose: bring market knowledge and the capacity to execute into the same founding team."
       },
       "principles": {
         "label": "Operating principles",
-        "headline": "How we make the build count.",
+        "headline": "What guides the work.",
         "rows": [
           {
-            "title": "Start with the customer.",
-            "body": "Look for a problem people need solved, a way to reach them and a reason they will pay. Let that evidence shape the technology."
+            "title": "Understand before prescribing.",
+            "body": "Listen to customers and the people delivering the service. Their habits, budgets, and alternatives shape the brief."
           },
           {
-            "title": "Put AI to work deliberately.",
-            "body": "Use AI where it improves the product or the way the business runs. Evaluate it against real tasks, costs and failure cases."
+            "title": "Make technology earn its place.",
+            "body": "Choose tools for their usefulness, reliability, and cost. Apply AI where it improves the outcome, with clear responsibility for decisions."
           },
           {
-            "title": "Keep ownership human.",
-            "body": "Make it clear who reviews outputs, handles exceptions and owns the outcome. Build around local language, connectivity, data access and trust."
+            "title": "Build for what comes after launch.",
+            "body": "Put the team, financial discipline, and operating routines in place early. A launch matters when the business can keep delivering."
           }
         ]
       }
@@ -284,16 +284,16 @@ export const referenceCopy = {
     "thesis": {
       "header": {
         "eyebrow": "Our thesis",
-        "headline": "The case for building differently.",
-        "subcopy": "AI expands what small teams can build. Our thesis explores how local insight and operating capacity can turn that potential into companies."
+        "headline": "Ambition needs the capacity to act.",
+        "subcopy": "Our thesis starts with the gap between seeing an opportunity and building a company that can deliver on it. Explore the role of shared execution, useful technology, and a close understanding of the market."
       },
       "statement": {
-        "label": "THE AI-NATIVE STUDIO THESIS",
-        "headline": "Build capacity into the company.",
+        "label": "The venture studio thesis",
+        "headline": "Build around the conditions. Grow from the evidence.",
         "pillars": [
-          "01 / Begin with customer demand.",
-          "02 / Build AI into products and operations.",
-          "03 / Test the economics in the real market."
+          "01 / Start with customer demand and local context.",
+          "02 / Develop the product and the company together.",
+          "03 / Expand when the economics support it."
         ]
       },
       "list": {
@@ -304,8 +304,8 @@ export const referenceCopy = {
     "journal": {
       "header": {
         "eyebrow": "Studio journal",
-        "headline": "Notes from the build.",
-        "subcopy": "Decisions, questions and lessons from products, AI systems and company building in East Africa."
+        "headline": "Lessons from the work.",
+        "subcopy": "Decisions, questions, and observations from building products and companies. East African experience, with lessons for the demanding markets beyond it."
       },
       "list": {
         "label": "Explore",
@@ -314,16 +314,16 @@ export const referenceCopy = {
     },
     "contact": {
       "eyebrow": "Build with Vuka",
-      "headline": "What are you working on?",
-      "subcopy": "Tell us who has the problem, what you have learned and where you need a building partner.",
+      "headline": "What could we build together?",
+      "subcopy": "Tell us the opportunity you see, the people it could serve, and what you know so far. We can explore where Vuka would add the most value.",
       "note": "Prefer email? hello@vukaventures.co ↗",
-      "formTitle": "Start with what you know"
+      "formTitle": "Start with the opportunity"
     },
     "talent": {
       "eyebrow": "Join the studio",
-      "headline": "Bring your craft. Build with us.",
-      "subcopy": "Help turn AI capability into useful products and real businesses. We welcome engineering, commercial and domain expertise.",
-      "note": "Expressions of interest Product · AI engineering · Venture operations · Domain expertise",
+      "headline": "Bring your craft. Make the build stronger.",
+      "subcopy": "We welcome people who can turn complex problems into useful products and well-run businesses. Bring your expertise, curiosity, and willingness to work close to the customer.",
+      "note": "Expressions of interest\nProduct · Engineering & AI · Commercial · Venture operations · Domain expertise",
       "formTitle": "Tell us what you bring"
     }
   },
@@ -331,13 +331,13 @@ export const referenceCopy = {
     "founders": {
       "header": {
         "eyebrow": "For founders",
-        "headline": "You know the problem. Let’s build the company.",
-        "subcopy": "Bring the customer insight and the evidence behind it. We partner with you to build an AI-native product, test the business model and design how the company will operate.",
+        "headline": "Your insight. A company built around it.",
+        "subcopy": "You see a customer need others have missed. We work alongside you to test the opportunity, develop the solution, and build a business that can deliver within the realities of its market.",
         "cta": "Discuss your venture ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Your market knowledge. A shared AI-native build.",
+        "headline": "Your market knowledge. Our shared commitment.",
         "youLabel": "You bring",
         "you": [
           "Customer insight and access",
@@ -346,32 +346,32 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "AI product and engineering",
-          "Commercial and operating design",
-          "A shared build process"
+          "Product design and engineering",
+          "Pricing, distribution, and customer acquisition",
+          "Financial and operating foundations"
         ]
       },
       "process": {
         "label": "How we work together",
-        "headline": "From an opportunity to a shared build.",
+        "headline": "From customer insight to a shared build.",
         "steps": [
           {
-            "title": "Find the opportunity",
-            "body": "Work through the customer problem, existing alternatives and where AI could create a meaningful advantage."
+            "title": "Examine the opportunity",
+            "body": "Look at the customer need, available alternatives, and willingness to pay. Understand what access, trust, and affordability mean for the business."
           },
           {
-            "title": "Agree the partnership",
-            "body": "Define the first build, responsibilities, data access and commercial terms before the work begins."
+            "title": "Agree how we will build",
+            "body": "Define the first product, contributions, decision rights, and commercial terms. Make sure the scope fits the resources available."
           },
           {
-            "title": "Build against evidence",
-            "body": "Test with real users. Evaluate the AI system, customer experience and economics together."
+            "title": "Learn with customers",
+            "body": "Test adoption, delivery costs, and repeat use. Develop the company around the evidence as it emerges."
           }
         ]
       },
       "engagement": {
         "label": "The engagement",
-        "headline": "A co-founding relationship.",
+        "headline": "A shared build. Terms agreed together.",
         "body": "Equity alignment, build scope and each side’s contribution are agreed before work begins. The right structure depends on the venture and the capacity required."
       },
       "related": {
@@ -383,19 +383,24 @@ export const referenceCopy = {
       "faq": {
         "label": "Common questions",
         "headline": "Before we work together.",
-        "cta": "Explore Founder-in-Residence or Studio Origination ↗"
+        "cta": "Explore Founder-in-Residence ↗"
+      },
+      "closing": {
+        "headline": "You know the need. Let’s explore the business.",
+        "body": "Tell us what customers need, what you have tested, and where a studio partner could help.",
+        "cta": "Discuss your venture ↗"
       }
     },
     "corporates": {
       "header": {
         "eyebrow": "For corporations",
-        "headline": "Your next business starts with what you know.",
-        "subcopy": "Turn domain expertise, customer relationships and usable data into an AI-native venture with a clear commercial purpose.",
+        "headline": "Your advantage. New room to grow.",
+        "subcopy": "Your customers, expertise, and distribution can open the door to a new business. We help turn that advantage into a venture with its own market, economics, and ability to deliver.",
         "cta": "Discuss a corporate venture ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Your business advantage. A new venture around it.",
+        "headline": "Established strengths. Independent venture thinking.",
         "youLabel": "You bring",
         "you": [
           "Domain expertise and customer access",
@@ -404,26 +409,26 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "Venture and AI product design",
-          "Engineering and system evaluation",
-          "Launch and operating foundations"
+          "Opportunity validation and venture design",
+          "Product development and engineering",
+          "Go-to-market and operating execution"
         ]
       },
       "process": {
         "label": "How we work together",
-        "headline": "From an opportunity to a shared build.",
+        "headline": "From business advantage to a new venture.",
         "steps": [
           {
-            "title": "Find the commercial opening",
-            "body": "Identify a customer problem your organisation is well placed to solve, and test where AI changes the business case."
+            "title": "Find an opening worth pursuing",
+            "body": "Look beyond internal assumptions. Test whether your assets and customer access solve a problem people will pay to address."
           },
           {
-            "title": "Define the venture",
-            "body": "Agree IP, data permissions, governance, fees and any equity warrant. Establish the relationship with the parent company."
+            "title": "Give the venture room to operate",
+            "body": "Agree ownership, data access, governance, fees, and warrant terms. Set clear boundaries between the venture and its parent."
           },
           {
-            "title": "Build for independence",
-            "body": "Develop the product, customer proposition and operating model of a business that can stand on its own."
+            "title": "Build for customers",
+            "body": "Develop the product and route to market together. Establish the team, delivery model, and commercial discipline to stand on its own."
           }
         ]
       },
@@ -442,18 +447,23 @@ export const referenceCopy = {
         "label": "Common questions",
         "headline": "Before we work together.",
         "cta": "Explore Corporate Spinouts ↗"
+      },
+      "closing": {
+        "headline": "What could your next business become?",
+        "body": "Bring the customer relationships, expertise, or assets you believe could support a new venture.",
+        "cta": "Explore a corporate venture ↗"
       }
     },
     "government": {
       "header": {
         "eyebrow": "For government and institutions",
-        "headline": "Useful services. Accountable AI.",
-        "subcopy": "Build digital public services around the people who use them. Scope AI to specific tasks, with clear review, data handling and operational ownership.",
+        "headline": "Public purpose. Lasting delivery.",
+        "subcopy": "Develop digital services people can access and institutions can sustain. We bring design, engineering, and operational thinking to the realities of budgets, infrastructure, and public accountability.",
         "cta": "Discuss a public service ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Your public mandate. A practical path to delivery.",
+        "headline": "Your mandate. A service equipped to deliver.",
         "youLabel": "You bring",
         "you": [
           "Service needs and user access",
@@ -462,32 +472,32 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "Service and product design",
-          "AI evaluation and engineering",
-          "Documentation and capability transfer"
+          "Accessible service and product design",
+          "Engineering and practical AI",
+          "Training, documentation, and handover"
         ]
       },
       "process": {
         "label": "How we work together",
-        "headline": "From an opportunity to a shared build.",
+        "headline": "From public need to dependable service.",
         "steps": [
           {
-            "title": "Define the service need",
-            "body": "Understand users, workflows and the decisions involved. Identify where AI may help and where human judgment must lead."
+            "title": "Understand the service in use",
+            "body": "Work with citizens and frontline teams to understand access, language, connectivity, and the workflows behind the service."
           },
           {
-            "title": "Agree the pilot",
-            "body": "Define service boundaries, data access, acceptance criteria and the institutional approval route."
+            "title": "Set a practical delivery scope",
+            "body": "Agree the pilot, dependencies, budget, acceptance criteria, and approval route. Define institutional ownership from the start."
           },
           {
-            "title": "Build, evaluate and transfer",
-            "body": "Test with users, evaluate performance and failure cases, and prepare the internal team to operate the service."
+            "title": "Deliver and equip the team",
+            "body": "Test in everyday conditions. Provide the documentation, training, and operating routines needed to maintain the service."
           }
         ]
       },
       "engagement": {
         "label": "The engagement",
-        "headline": "Defined scope. Milestone-based delivery.",
+        "headline": "Clear scope. Accountable delivery.",
         "body": "Public-sector engagements use scoped delivery contracts without an equity warrant. Timelines and fees reflect integrations, approvals and the agreed service boundary."
       },
       "related": {
@@ -500,18 +510,23 @@ export const referenceCopy = {
         "label": "Common questions",
         "headline": "Before we work together.",
         "cta": "Explore Government Innovation ↗"
+      },
+      "closing": {
+        "headline": "A public need. A practical next step.",
+        "body": "Tell us who the service must reach, the challenge today, and the resources available to address it.",
+        "cta": "Discuss your service ↗"
       }
     },
     "investors": {
       "header": {
-        "eyebrow": "For investors and DFIs",
-        "headline": "Back a new way to build companies.",
-        "subcopy": "Explore an AI-native venture studio thesis grounded in East African markets. Assess the opportunities, operating approach and capacity the next phase of the studio would require.",
+        "eyebrow": "For investors & development partners",
+        "headline": "Back the capacity. Build lasting value.",
+        "subcopy": "Explore a venture studio grounded in East African experience and focused on the work behind durable businesses: customer demand, technical execution, operating discipline, and viable economics.",
         "cta": "Discuss studio investment ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Your investment lens. Our operating thesis.",
+        "headline": "Your investment perspective. Our building experience.",
         "youLabel": "You bring",
         "you": [
           "An investment mandate",
@@ -520,32 +535,32 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "An AI-native studio thesis",
-          "Local company-building experience",
-          "A framework for testing ventures"
+          "Market knowledge and company-building experience",
+          "A framework for selecting and proving opportunities",
+          "An operating model for shared venture execution"
         ]
       },
       "process": {
         "label": "How we work together",
-        "headline": "From an opportunity to a shared build.",
+        "headline": "From shared conviction to an informed partnership.",
         "steps": [
           {
-            "title": "Examine the thesis",
-            "body": "Assess where AI could change product capability and operating economics in the markets we know."
+            "title": "Examine the building thesis",
+            "body": "Assess how shared capabilities can help ventures address underserved demand and deliver within demanding market conditions."
           },
           {
-            "title": "Review the foundations",
-            "body": "Distinguish current work and capacity from the pipeline and team the studio intends to build."
+            "title": "Review what exists today",
+            "body": "Examine the work, team capacity, and operating foundations. Distinguish current capabilities from the resources required for the next stage."
           },
           {
-            "title": "Explore the structure",
-            "body": "Discuss capital requirements, governance, selection criteria and reporting through due diligence."
+            "title": "Explore the investment structure",
+            "body": "Work through capital needs, governance, venture selection, and reporting as part of due diligence."
           }
         ]
       },
       "engagement": {
         "label": "The engagement",
-        "headline": "A founding-stage studio. A specific investment conversation.",
+        "headline": "A founding-stage studio. A considered next step.",
         "body": "Discuss what exists today and what the next phase requires. Capital deployment, governance and venture selection are developed through due diligence."
       },
       "related": {
@@ -558,18 +573,23 @@ export const referenceCopy = {
         "label": "Common questions",
         "headline": "Before we work together.",
         "cta": "Read our thesis ↗"
+      },
+      "closing": {
+        "headline": "Share the conviction. Examine the foundations.",
+        "body": "Let’s discuss the studio’s current stage, the opportunity ahead, and what a well-structured partnership would require.",
+        "cta": "Discuss studio investment ↗"
       }
     },
     "partners": {
       "header": {
         "eyebrow": "For technology partners",
-        "headline": "Help good tools become useful businesses.",
-        "subcopy": "Work with a local studio to help qualifying East African ventures access, evaluate and adopt AI models, compute and development tools.",
+        "headline": "Your technology. Useful in more hands.",
+        "subcopy": "Help ventures turn capable tools into products and workflows people can rely on. We bring market context, integration experience, and a clear view of what adoption costs.",
         "cta": "Explore a partnership ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Your technology. A local path to adoption.",
+        "headline": "Technical capability. A practical route to adoption.",
         "youLabel": "You bring",
         "you": [
           "Models, infrastructure or tools",
@@ -578,26 +598,26 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "Venture qualification and context",
+          "Venture needs and local operating context",
           "Integration and adoption support",
-          "Feedback from practical use"
+          "Feedback from day-to-day use"
         ]
       },
       "process": {
         "label": "How we work together",
-        "headline": "From an opportunity to a shared build.",
+        "headline": "From technical access to useful adoption.",
         "steps": [
           {
-            "title": "Establish the fit",
-            "body": "Connect your programme objectives and technical requirements to the work ventures need to do."
+            "title": "Connect the tool to the need",
+            "body": "Identify the tasks a venture needs to perform and whether your technology improves quality, access, or cost."
           },
           {
-            "title": "Define access and costs",
-            "body": "Confirm eligibility, usage limits, data terms and the costs ventures will face beyond any credits."
+            "title": "Agree the conditions for access",
+            "body": "Confirm programme eligibility, data terms, usage limits, support, and costs after any credits expire."
           },
           {
-            "title": "Support useful adoption",
-            "body": "Scope onboarding, evaluation and reporting around whether the tools help ventures build and operate."
+            "title": "Support adoption in the business",
+            "body": "Scope integration, onboarding, and evaluation around the people who will use and operate the tools."
           }
         ]
       },
@@ -615,7 +635,12 @@ export const referenceCopy = {
       "faq": {
         "label": "Common questions",
         "headline": "Before we work together.",
-        "cta": "Explore our infrastructure thesis ↗"
+        "cta": "Read our studio thesis ↗"
+      },
+      "closing": {
+        "headline": "Help useful technology reach further.",
+        "body": "Bring your tools, programme, or infrastructure. Let’s explore where they could make a venture stronger.",
+        "cta": "Explore a partnership ↗"
       }
     }
   },
@@ -623,13 +648,13 @@ export const referenceCopy = {
     "studio-origination": {
       "header": {
         "eyebrow": "Build pathway / Studio Origination",
-        "headline": "A market opening. A company to build.",
-        "subcopy": "Join as a domain co-founder around an opportunity developed by the studio. Together, build an AI-native business around a problem you understand.",
+        "headline": "An opening worth pursuing. A company to co-found.",
+        "subcopy": "Join as a domain co-founder around an opportunity developed by the studio. Bring the market knowledge and relationships to help turn an initial thesis into a business customers choose.",
         "cta": "Discuss Studio Origination ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Studio research. Your domain conviction.",
+        "headline": "Studio research. Your experience in the market.",
         "youLabel": "You bring",
         "you": [
           "Deep knowledge of the market",
@@ -638,9 +663,9 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "Opportunity research and validation",
-          "AI product and engineering",
-          "Company-building support"
+          "Opportunity research and customer validation",
+          "Product development and engineering",
+          "Commercial and operating support"
         ]
       },
       "process": {
@@ -648,16 +673,16 @@ export const referenceCopy = {
         "headline": "From first evidence to a working business.",
         "steps": [
           {
-            "title": "Find the opening",
-            "body": "Research customer problems, test demand and assess where AI could improve the product or the cost of delivery."
+            "title": "Investigate the opening",
+            "body": "Research the customer problem, existing options, and the practical barriers to serving the market. Establish whether the demand and economics justify a build."
           },
           {
             "title": "Form the founding partnership",
-            "body": "Bring domain expertise and studio capacity together. Agree contributions, decision rights and commercial alignment."
+            "body": "Bring sector knowledge and studio capacity together. Agree contributions, ownership, and decision rights before committing resources."
           },
           {
-            "title": "Prove the business",
-            "body": "Build a first product, evaluate the AI system and test customer adoption before expanding the scope."
+            "title": "Prove the business with customers",
+            "body": "Build a first product, test adoption, and understand the cost of delivery. Use what we learn to decide the next investment of time and capital."
           }
         ]
       },
@@ -676,18 +701,23 @@ export const referenceCopy = {
         "label": "Common questions",
         "headline": "Before we work together.",
         "cta": "Read the venture-building thesis ↗"
+      },
+      "closing": {
+        "headline": "A market you know. A venture we could build.",
+        "body": "Tell us about your sector experience, the customers you understand, and your ambition to co-found.",
+        "cta": "Explore co-founding ↗"
       }
     },
     "founder-in-residence": {
       "header": {
         "eyebrow": "Build pathway / Founder-in-Residence",
-        "headline": "Your insight. Our next build.",
-        "subcopy": "Bring a validated customer problem. Work with the studio on an AI-native product and the operating foundations of a company.",
+        "headline": "You know the opportunity. Let’s build around it.",
+        "subcopy": "Bring customer evidence and the ambition to lead a venture. Work with the studio on the product, the route to revenue, and the organisation needed to deliver consistently.",
         "cta": "Discuss the residency ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Founder conviction. A studio built to execute.",
+        "headline": "Founder conviction. The capacity to execute.",
         "youLabel": "You bring",
         "you": [
           "Customer evidence and access",
@@ -696,9 +726,9 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "AI product and engineering",
-          "Commercial experimentation",
-          "Operating systems and workflows"
+          "Product development and engineering",
+          "Commercial testing and customer acquisition",
+          "Financial controls and operating systems"
         ]
       },
       "process": {
@@ -706,22 +736,22 @@ export const referenceCopy = {
         "headline": "From first evidence to a working business.",
         "steps": [
           {
-            "title": "Examine the evidence",
-            "body": "Work through the customer need, existing alternatives and the role AI could play in a viable business."
+            "title": "Work through the evidence",
+            "body": "Examine the customer need, access to the market, and willingness to pay. Identify the assumptions that matter most."
           },
           {
-            "title": "Scope the first build",
-            "body": "Define the product boundary, data needs, evaluation criteria and each side’s contribution."
+            "title": "Define a focused first build",
+            "body": "Agree the product boundary, responsibilities, resources, and success criteria. Choose technology to fit the job and the budget."
           },
           {
-            "title": "Build and learn with customers",
-            "body": "Test the product in use. Improve the experience, reliability and economics as the evidence develops."
+            "title": "Build, sell, and learn",
+            "body": "Test with customers and refine the product alongside pricing, distribution, and delivery. Make the next decisions from evidence."
           }
         ]
       },
       "engagement": {
         "label": "The engagement",
-        "headline": "An operational co-founder. Terms agreed before the sprint.",
+        "headline": "A co-founding arrangement. Agreed before the build.",
         "body": "Equity, any build capital and ongoing support are scoped per venture. The proposed 90-day sprint depends on an agreed product boundary, inputs and responsibilities."
       },
       "related": {
@@ -734,18 +764,23 @@ export const referenceCopy = {
         "label": "Common questions",
         "headline": "Before we work together.",
         "cta": "Compare with Studio Origination ↗"
+      },
+      "closing": {
+        "headline": "Bring the insight. Let’s shape the build.",
+        "body": "Start with the customer problem and what you have learned. We’ll explore the product, the business, and the fit between us.",
+        "cta": "Discuss the residency ↗"
       }
     },
     "corporate-spinout": {
       "header": {
         "eyebrow": "Build pathway / Corporate Spinout",
-        "headline": "Build beyond the core business.",
-        "subcopy": "Create an AI-native venture around a validated opportunity, with the governance and operating foundations to stand apart from its corporate parent.",
+        "headline": "Build on your strengths. Beyond your core.",
+        "subcopy": "Create a new venture from the assets and relationships your organisation has earned. We help shape the product, governance, and economics it needs to compete on its own.",
         "cta": "Start a spinout conversation ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Corporate knowledge. Independent venture thinking.",
+        "headline": "Corporate advantage. A focused new business.",
         "youLabel": "You bring",
         "you": [
           "An executive sponsor",
@@ -754,9 +789,9 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "Venture and AI product design",
-          "Engineering and evaluation",
-          "Launch and operating execution"
+          "Venture design and customer validation",
+          "Product development and engineering",
+          "Commercial launch and operating support"
         ]
       },
       "process": {
@@ -765,15 +800,15 @@ export const referenceCopy = {
         "steps": [
           {
             "title": "Validate the advantage",
-            "body": "Test customer demand and identify what your organisation brings that a new venture can build on."
+            "body": "Test demand and establish which customers, assets, and capabilities give the venture a credible head start."
           },
           {
             "title": "Structure the company",
-            "body": "Agree ownership, data access, governance, delivery fees and warrant terms before committing to the build."
+            "body": "Agree ownership, IP, data access, governance, build fees, and warrant terms. Define how the venture relates to the parent."
           },
           {
-            "title": "Build for the market",
-            "body": "Develop the AI product, test adoption and establish the processes and team needed for independent operation."
+            "title": "Build a business customers choose",
+            "body": "Develop the product and distribution model. Establish the people, processes, and commercial discipline needed for independent operation."
           }
         ]
       },
@@ -792,18 +827,23 @@ export const referenceCopy = {
         "label": "Common questions",
         "headline": "Before we work together.",
         "cta": "Explore the corporate partnership route ↗"
+      },
+      "closing": {
+        "headline": "Make room for your next business.",
+        "body": "Let’s look at the opportunity, your organisation’s advantage, and the foundations of an independent venture.",
+        "cta": "Discuss a spinout ↗"
       }
     },
     "government-innovation": {
       "header": {
         "eyebrow": "Build pathway / Government Innovation",
-        "headline": "A clear mandate. A service people can use.",
-        "subcopy": "Build a defined public service with AI where it improves the work. Keep user needs, human oversight and institutional requirements central to delivery.",
+        "headline": "A clear mandate. A service people can rely on.",
+        "subcopy": "Co-build a defined public service around the people who need it and the institution that will run it. Design for access, affordability, and continued delivery from the outset.",
         "cta": "Scope a public service ↗"
       },
       "partnership": {
         "label": "The partnership",
-        "headline": "Public purpose. Practical AI delivery.",
+        "headline": "Public purpose. Practical delivery.",
         "youLabel": "You bring",
         "you": [
           "A defined mandate and users",
@@ -812,8 +852,8 @@ export const referenceCopy = {
         ],
         "weLabel": "Vuka brings",
         "we": [
-          "Service design and engineering",
-          "Evaluation of AI-assisted workflows",
+          "Accessible service design and engineering",
+          "Technology evaluation and integration",
           "Training and operational handover"
         ]
       },
@@ -822,16 +862,16 @@ export const referenceCopy = {
         "headline": "From a clear scope to a useful service.",
         "steps": [
           {
-            "title": "Map the work",
-            "body": "Understand the service, the people using it and the decisions involved. Assess data readiness and where AI is appropriate."
+            "title": "Map the service",
+            "body": "Understand users, frontline workflows, and existing systems. Identify the barriers to access and the resources available to address them."
           },
           {
-            "title": "Scope a useful pilot",
-            "body": "Agree deliverables, evaluation criteria, dependencies and the approval process. Make responsibility for each decision clear."
+            "title": "Agree a useful pilot",
+            "body": "Define the service boundary, deliverables, dependencies, and approval route. Make responsibilities and acceptance criteria clear."
           },
           {
-            "title": "Deliver and equip the team",
-            "body": "Test the service and its failure cases. Provide the documentation, training and handover needed to operate it."
+            "title": "Deliver and transfer capability",
+            "body": "Test with users in everyday conditions. Equip the internal team with documentation, training, and a workable plan for continued operation."
           }
         ]
       },
@@ -850,6 +890,11 @@ export const referenceCopy = {
         "label": "Common questions",
         "headline": "Before we work together.",
         "cta": "Explore the government audience route ↗"
+      },
+      "closing": {
+        "headline": "Turn the mandate into a service people use.",
+        "body": "Bring the need, the institutional context, and your priorities. Let’s define a useful first engagement.",
+        "cta": "Explore a public-service build ↗"
       }
     }
   }

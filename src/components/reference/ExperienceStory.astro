@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import workshopPhoto from '@/assets/photos/value-proposition-session.jpg';
+import { homepageCopy } from '@/data/copy/homepage';
+const copy = homepageCopy.story;
+---
+<div class="experience-story">
+  <figure class="experience-photo">
+    <div class="experience-photo-frame">
+      <Image src={workshopPhoto} alt="A facilitator presenting a value proposition canvas beside a laptop and projector during a workshop." widths={[480, 720, 1100]} sizes="(max-width: 1023px) calc(100vw - 48px), 48vw" format="webp" quality={85} loading="lazy" />
+    </div>
+  </figure>
+  <div class="experience-copy">
+    <p class="reference-label">{copy.label}</p>
+    <h2 class="reference-h2">Experience earned <br />where the work <span>gets hard.</span></h2>
+    <div class="experience-reading">{copy.paragraphs.map(paragraph => <p>{paragraph.text}</p>)}</div>
+    <a href="/about" class="editorial-link">{copy.cta}</a>
+  </div>
+</div>
+<style>
+  .experience-story { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); align-items: center; gap: clamp(40px,6vw,96px); }
+  .experience-photo { margin: 0; }
+  .experience-photo-frame { position: relative; isolation: isolate; }
+  .experience-photo-frame::before { content: ''; position: absolute; width: 72px; height: 72px; left: -12px; bottom: -12px; background: var(--color-rift-green); border-radius: 2px; z-index: -1; }
+  .experience-photo-frame img { display: block; width: 100%; height: auto; border-radius: 3px; }
+  .experience-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+  .experience-copy h2 { font-size: clamp(32px,3vw,44px); max-width: 24ch; }
+  .experience-copy h2 span { color: var(--color-link); }
+  .experience-reading { display: flex; flex-direction: column; gap: 16px; max-width: 49ch; font-size: 17px; line-height: 1.65; }
+  @media (max-width: 1023px) {
+    .experience-story { grid-template-columns: minmax(0,1fr); gap: 36px; }
+    .experience-copy { display: contents; }
+    .experience-copy > .reference-label { grid-row: 1; margin-bottom: -20px; }
+    .experience-copy h2 { grid-row: 2; }
+    .experience-photo { grid-row: 3; }
+    .experience-reading { font-size: 17px; }
+    .experience-copy h2 br { display: none; }
+  }
+</style>

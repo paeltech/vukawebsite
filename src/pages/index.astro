@@ -1,38 +1,44 @@
 ---
+import LineIcon from '@/components/ui/LineIcon.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Section from '@/components/layout/Section.astro';
+import Container from '@/components/layout/Container.astro';
+import Button from '@/components/ui/Button.astro';
 import ReferenceHero from '@/components/reference/ReferenceHero.astro';
-import Partners from '@/components/reference/Partners.astro';
-import Services from '@/components/reference/Services.astro';
-import BuildProcess from '@/components/reference/BuildProcess.astro';
 import VentureFeature from '@/components/reference/VentureFeature.astro';
-import StudioFeature from '@/components/reference/StudioFeature.astro';
-import Closing from '@/components/reference/Closing.astro';
-import { referenceCopy } from '@/data/copy/reference';
+import HomeBuildSections from '@/components/reference/HomeBuildSections.astro';
+import ExperienceStory from '@/components/reference/ExperienceStory.astro';
+import { homepageCopy as copy } from '@/data/copy/homepage';
 import { isPortfolioEnabled } from '@/config/site';
-const copy = referenceCopy.home;
+const audienceHrefs = ['/founders', '/corporates', '/government', '/investors'];
 ---
-<BaseLayout class="reference-page">
+<BaseLayout class="reference-page" title="African venture studio · East Africa" description={copy.hero.paragraphs[0].text}>
   <Section class="reference-page-intro reference-home-intro overflow-hidden">
-    <ReferenceHero {...copy.hero} home cta={copy.hero.primary} href="/work-with-us" secondary={copy.hero.secondary} />
+    <ReferenceHero eyebrow={copy.hero.label} headline={copy.hero.headline} highlight={copy.hero.highlight} rotatingWords={copy.hero.rotatingWords} lead={copy.hero.paragraphs[0].text} home cta={copy.hero.primary} href="/work-with-us" secondary={copy.hero.secondary} secondaryHref="#story" />
   </Section>
+  <Section id="story" class="reference-section"><ExperienceStory /></Section>
   <Section id="why" class="reference-section">
     <div class="reference-proposition">
-      <div><p class="reference-label">{copy.why.label}</p><h2 class="reference-h2">{copy.why.headline}</h2></div>
-      <div class="reference-reading"><p class="reference-lead">{copy.why.lead}</p><p>{copy.why.body}</p><a href="/what-we-do" class="editorial-link">{copy.why.cta}</a></div>
+      <div><p class="reference-label">{copy.opportunity.label}</p><h2 class="reference-h2">{copy.opportunity.headline}</h2></div>
+      <div class="reference-reading">{copy.opportunity.paragraphs.map(paragraph => <p>{paragraph.text}</p>)}</div>
     </div>
   </Section>
-  <Section id="audiences" variant="sand" class="reference-section"><Partners /></Section>
-  <Section id="services" class="reference-section"><span id="pathways" aria-hidden="true"></span><Services home /></Section>
-  <Section id="process" variant="dark" class="reference-section"><BuildProcess /></Section>
-  <Section id="difference" class="reference-section">
-    <div class="reference-difference">
-      <div class="reference-difference-heading"><p class="reference-label">{copy.difference.label}</p><h2 class="reference-h2">{copy.difference.headline}</h2></div>
-      <div class="reference-comparisons">{copy.difference.comparisons.map(item => <div><h3>{item.title}</h3><p>{item.body}</p></div>)}</div>
-      <div class="reference-difference-bottom"><p class="reference-lead">{copy.difference.lead}</p><div class="reference-difference-body"><p>{copy.difference.body}</p><a href="/about" class="editorial-link">{copy.difference.cta}</a></div></div>
-    </div>
+  <Section id="audiences" variant="sand" class="reference-section">
+    <div class="reference-editorial mb-10"><p class="reference-label">{copy.audiences.label}</p><h2 class="reference-h2">{copy.audiences.headline}</h2></div>
+    {copy.audiences.items.map((item, index) => <article class="reference-partner-row">
+      <div class="reference-audience-heading"><LineIcon name={(['founder', 'corporate', 'institution', 'investor'] as const)[index]} class="reference-row-icon" /><h3>{item.label.split(' / ')[1]}</h3></div>
+      <div class="reference-row-copy"><h4>{item.headline}</h4>{item.paragraphs.map(text => <p>{text}</p>)}<a href={audienceHrefs[index]} class="editorial-link">{item.cta}</a></div>
+    </article>)}
   </Section>
-  {isPortfolioEnabled() && <Section id="portfolio" variant="sand" class="reference-section"><VentureFeature /></Section>}
-  <Section id="studio" class="reference-section"><span id="join-team" aria-hidden="true"></span><StudioFeature /></Section>
-  <Closing />
+  <HomeBuildSections />
+  {isPortfolioEnabled() && <Section id="portfolio" variant="sand" class="reference-section">
+    <div class="reference-stack">
+      <div class="reference-venture-heading"><div><p class="reference-label">{copy.portfolio.label}</p><h2 class="reference-h2">{copy.portfolio.headline}</h2></div></div>
+      <VentureFeature hideHeading />
+    </div>
+  </Section>}
+  <section class="reference-closing"><Container><div class="reference-closing-grid">
+    <div><p class="reference-label">{copy.closing.label}</p><h2>{copy.closing.headline}</h2></div>
+    <div>{copy.closing.paragraphs.map(paragraph => <p>{paragraph.text}</p>)}<div class="reference-actions"><Button href="/work-with-us" variant="light" size="lg">{copy.closing.primary}</Button><Button href="/investors" variant="light" size="lg">{copy.closing.secondary}</Button></div></div>
+  </div></Container></section>
 </BaseLayout>

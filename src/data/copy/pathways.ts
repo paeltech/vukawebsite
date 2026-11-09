@@ -171,22 +171,17 @@ navigation experience`,
 partnership pursuit with AWS Activate, Google for
 Startups, Microsoft for Startups, and Anthropic`,
     ],
-    commercialTerms: `Equity is structured per venture based on the relative
-contribution of the founding partner and the studio.
-Terms are defined clearly at the outset and documented
-in a co-founding agreement before the build begins.
+    commercialTerms: `Equity reflects the relative contributions of the founding partner and the studio. Ownership, governance, and responsibilities are documented in a co-founding agreement before the build begins.
 
-There is no generic equity split. There is a structured
-conversation about what each party brings — and a fair
-arrangement that reflects that.`,
+There is no standard split. We agree a structure around what each side contributes.`,
     faqs: [
   {
     "question": "Do I need to arrive with an idea?",
     "answer": "This pathway starts with an opportunity developed by the studio. You bring domain knowledge, customer relationships and the commitment to become a co-founder."
   },
   {
-    "question": "How is an AI-native opportunity assessed?",
-    "answer": "We examine customer demand, access to appropriate data, technical feasibility and the cost of delivering value. A working model is one input; the opportunity also needs a business case."
+    "question": "How is an opportunity assessed?",
+    "answer": "We examine demand, customer access, delivery requirements, and the economics of the business. The opportunity needs a credible route to customers and a way to serve them with the resources available."
   },
   {
     "question": "How is equity decided?",
@@ -285,19 +280,13 @@ for Startups, Microsoft for Startups, and Anthropic`,
       `Regulatory navigation and East African market calibration
 built from over a decade of operating in this ecosystem`,
     ],
-    commercialTerms: `Vuka takes 10–20% equity in exchange for embedded
-operational capacity, the venture lab cheque, and
-ongoing co-founder support. The specific split is
-discussed during the scoping session and reflects the
-relative contribution of the founder and the studio.
+    commercialTerms: `Vuka takes 10–20% equity in exchange for embedded operating capacity, the venture lab cheque, and ongoing co-founder support. The specific split and commitments are agreed during scoping.
 
-This is a co-founder arrangement, not a service
-agreement. Vuka's return is tied to the venture's
-outcome — which is exactly why the co-building is real.`,
+This is a co-founding arrangement, with Vuka’s return tied to the venture’s outcome.`,
     faqs: [
   {
     "question": "What should I bring to the first conversation?",
-    "answer": "Bring the customer problem, what you have learned, who you can reach and where you need help. You do not need to have chosen an AI model or designed the technical architecture."
+    "answer": "Bring the customer problem, what you have learned, who you can reach, and where you need a partner. We will explore the product and technical choices together."
   },
   {
     "question": "How do you approach the first build?",
@@ -408,20 +397,9 @@ over a decade of operating in this market`,
       `Smart Foundry relationship network as a warm entry
 point into East African corporate ecosystems`,
     ],
-    commercialTerms: `Engagement structure: fee-for-service plus equity warrant.
+    commercialTerms: `Corporate spinouts combine a scoped build fee with an equity warrant. Fees reflect the work, complexity, and timeline; the warrant aligns Vuka with the venture’s long-term outcome. Standard warrant terms are available for review before scoping.
 
-The fee covers embedded operational capacity for the
-duration of the build. It is scoped per engagement
-based on build complexity and timeline.
-
-The equity warrant gives Vuka a stake in the spinout's
-long-term success. Standard warrant terms are available
-for review before the scoping conversation.
-
-IP ownership is retained by the corporate parent.
-This is a standard term, not a negotiation point.
-
-All terms are agreed and documented before any work begins.`,
+IP remains with the corporate parent. Ownership, governance, and all commercial terms are documented before work begins.`,
     faqs: [
   {
     "question": "What makes an opportunity suitable for a spinout?",
@@ -541,19 +519,9 @@ a dual-channel product traceability service built
 for the Tanzanian market, deployed with TOSCI and
 ASA, and recognised at the presidential level`,
     ],
-    commercialTerms: `Government engagements are structured as scoped,
-milestone-based delivery contracts. Unlike corporate
-spinout engagements, there is no equity warrant component
-for government clients.
+    commercialTerms: `Government engagements use scoped, milestone-based delivery contracts without an equity warrant. Pricing reflects the service, timeline, and operating capacity required.
 
-Pricing is agreed per engagement based on the scope of
-the service, the build timeline, and the level of embedded
-capacity required.
-
-Vuka can support the identification of DFI co-financing
-instruments that may apply to your engagement — reducing
-or eliminating the government budget requirement in some
-cases. This is discussed during the scoping conversation.`,
+Where relevant, Vuka can help identify potential DFI co-financing instruments. Eligibility and any contribution to the budget are explored during scoping.`,
     faqs: [
   {
     "question": "Where can AI contribute to a public service?",
