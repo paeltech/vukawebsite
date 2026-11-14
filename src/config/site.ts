@@ -34,7 +34,6 @@ export const navLinks = [
   { label: 'How we work', href: '/what-we-do#process' },
   ...(siteConfig.portfolioEnabled ? [{ label: 'Portfolio', href: '/portfolio' }] : []),
   { label: 'Journal', href: '/studio-journal' },
-  ...(siteConfig.aboutEnabled ? [{ label: 'Studio', href: '/about' }] : []),
 ] as const;
 
 export const footerLinks = {
@@ -44,7 +43,6 @@ export const footerLinks = {
     { label: 'Our thesis', href: '/our-thesis' },
     { label: 'Studio journal', href: '/studio-journal' },
     ...(siteConfig.portfolioEnabled ? [{ label: 'Portfolio', href: '/portfolio' }] : []),
-    ...(siteConfig.aboutEnabled ? [{ label: 'About', href: '/about' }] : []),
   ],
   workWithUs: [
     { label: 'Founders', href: '/founders' },

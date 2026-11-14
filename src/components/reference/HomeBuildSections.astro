@@ -21,7 +21,7 @@ const summaries = [
     </div>
     <div class="capability-grid">
       {copy.services.items.map((item, index) => <article class="capability-card">
-        <div class="capability-top"><span class="capability-number" aria-hidden="true">0{index + 1}</span><p class="reference-label">{item.label.split(' / ')[1]}</p>
+        <div class="capability-top"><p class="reference-label">{item.label.split(' / ')[1]}</p>
           <LineIcon name={(['opportunity', 'product', 'operations', 'commercial'] as const)[index]} class="capability-mark" />
         </div>
         <h3>{item.headline}</h3><p class="capability-summary">{summaries[index]}</p>
@@ -76,7 +76,6 @@ const summaries = [
   .capability-card { display: flex; flex-direction: column; padding: 28px; background: #ece4d655; border: 1px solid #8b5a2b24; border-radius: 4px; transition: background .2s, border-color .2s; }
   .capability-card:hover, .capability-card:focus-within { background: #fffaf3; border-color: #8b5a2b66; }
   .capability-top { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; }
-  .capability-number { font-size: 12px; color: var(--color-baobab); opacity: .65; }
   .capability-top :global(.capability-mark) { width: 34px; height: 34px; margin-left: auto; color: var(--color-link); flex-shrink: 0; }
   .capability-card h3 { font-size: 23px; line-height: 1.25; letter-spacing: -.025em; font-weight: 400; max-width: 20ch; margin-bottom: 14px; }
   .capability-summary { font-size: 16px; line-height: 1.65; margin-bottom: 24px; }

@@ -1,11 +1,10 @@
 ---
 import Container from '@/components/layout/Container.astro';
 import Wordmark from '@/components/ui/Wordmark.astro';
-import { siteConfig, isAboutEnabled, isPortfolioEnabled } from '@/config/site';
+import { siteConfig, isPortfolioEnabled } from '@/config/site';
 const studioLinks = [
   { label: 'How we build', href: '/what-we-do' },
   ...(isPortfolioEnabled() ? [{ label: 'Portfolio', href: '/portfolio' }] : []),
-  ...(isAboutEnabled() ? [{ label: 'The studio', href: '/about' }] : []),
   { label: 'Our thesis', href: '/our-thesis' },
   { label: 'Studio journal', href: '/studio-journal' },
 ];

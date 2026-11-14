@@ -49,53 +49,53 @@ export const referenceCopy = {
     },
     "services": {
       "label": "The work behind the venture",
-      "headline": "Build the product. Strengthen the business.",
+      "headline": "We build the product and the business.",
       "cards": [
         {
           "label": "01 / Opportunity",
-          "title": "Find the opening.",
-          "body": "Understand the customer, existing alternatives, and willingness to pay. Test whether a clear need can support a viable business before committing to the build."
+          "title": "We find the opening.",
+          "body": "We speak with customers, examine existing alternatives, and test willingness to pay. Together, we establish whether the opportunity has the demand and economics to justify a build."
         },
         {
           "label": "02 / Product",
-          "title": "Make usefulness the advantage.",
-          "body": "Design around people's devices, connectivity, and habits. Bring engineering and AI to the problems where they improve the experience and make delivery more affordable."
+          "title": "We turn insight into useful products.",
+          "body": "We design and engineer around how people live, the devices they use, and what they can afford. We apply AI where it improves the product or lowers the cost of delivering it."
         },
         {
           "label": "03 / Operations",
-          "title": "Give the venture staying power.",
-          "body": "Put responsibilities, financial controls, governance, and day-to-day systems in place early. Build an organisation that can deliver reliably without unnecessary overhead."
+          "title": "We build the capacity to deliver.",
+          "body": "We help put the team, financial controls, governance, and daily routines in place. We develop these foundations alongside the product so the company can keep serving its customers."
         },
         {
           "label": "04 / Commercial",
-          "title": "Find a route to repeatable revenue.",
-          "body": "Develop pricing customers can afford, distribution that reaches them, and margins that support the company. Use sales evidence to decide where growth makes sense."
+          "title": "We work toward repeatable revenue.",
+          "body": "We work with you on pricing, distribution, and customer acquisition. We test what generates sales, understand the margins, and use that evidence to shape the next stage of growth."
         }
       ],
       "cta": "Explore our approach ↗"
     },
     "process": {
       "label": "Our approach",
-      "headline": "Earn the confidence to go further.",
+      "headline": "We build conviction through the work.",
       "steps": [
         {
           "title": "Discover",
-          "body": "Speak with customers and map the buying journey. Understand the practical barriers, available resources, and assumptions that could change the case for building."
+          "body": "We get close to customers and the way the market works. We test the assumptions, identify the barriers, and agree which opportunity is worth pursuing together."
         },
         {
           "title": "Prove",
-          "body": "Build the simplest useful version and test it in everyday conditions. Look for adoption, willingness to pay, and a cost of delivery the business can support."
+          "body": "We build the simplest useful version and put it in customers’ hands. We assess adoption, willingness to pay, and delivery costs before expanding the scope."
         },
         {
           "title": "Launch",
-          "body": "Bring the product to market with a clear route to customers. Establish the team, supplier relationships, and financial routines needed to serve them well."
+          "body": "We bring the product to market and establish the foundations to support it: distribution, people, supplier relationships, and financial routines."
         },
         {
           "title": "Grow",
-          "body": "Learn from customer behaviour and operating results. Improve retention, reliability, and margins before extending into new segments or markets."
+          "body": "We use customer behaviour and operating results to improve retention, reliability, and margins. We pursue new segments and markets when the business is ready."
         }
       ],
-      "body": "Commit resources as the evidence grows.",
+      "body": "We commit more resources as the evidence grows.",
       "cta": "Discuss your opportunity ↗"
     },
     "difference": {
@@ -163,35 +163,41 @@ export const referenceCopy = {
     "services": {
       "header": {
         "eyebrow": "What we do",
-        "headline": "Built for the market. Ready for what comes next.",
-        "subcopy": "We bring product, technology, commercial strategy, and operations into one shared build, shaping the venture around its customers and the conditions it has to work in.",
-        "cta": "Explore a build with Vuka ↗"
+        "headline": "We build category-defining ventures with bold partners.",
+        "subcopy": "We work alongside founders and institutions to turn market insight into businesses that can thrive under real constraints. We bring the product, technology, commercial expertise, and operating capacity to build them together.",
+        "cta": "Build with us ↗",
+        "highlight": "category-defining ventures"
       },
       "pathways": {
         "label": "Build pathways",
-        "headline": "Choose where the build begins.",
+        "headline": "We meet you where the opportunity begins.",
         "rows": [
           {
             "title": "Studio Origination",
-            "body": "Co-found around an opportunity researched by the studio. Bring the sector knowledge and customer relationships to help prove the case.",
+            "body": "We research opportunities and look for domain co-founders to build with us. We bring the early thesis and building capacity; you bring the sector knowledge and relationships to help prove it.",
             "cta": "Explore origination ↗"
           },
           {
             "title": "Founder-in-Residence",
-            "body": "Bring an opportunity you understand. Work alongside us to develop the product, reach customers, and establish the company.",
+            "body": "We partner with founders who bring a customer problem and the commitment to solve it. We work alongside you on the product, the route to revenue, and the company behind it.",
             "cta": "Explore the residency ↗"
           },
           {
             "title": "Corporate Spinout",
-            "body": "Build a new business from the advantages you already hold, with the focus and structure to operate beyond the core.",
+            "body": "We help corporates turn industry expertise, customer access, and existing assets into new businesses. We develop the product and the structure the venture needs to stand on its own.",
             "cta": "Explore spinouts ↗"
           },
           {
             "title": "Government Innovation",
-            "body": "Develop a digital service around citizen needs, available resources, and a clear plan for institutional ownership.",
+            "body": "We co-build digital services with institutions, designing around citizen needs, available budgets, and the team that will run them. We support delivery, training, and handover from the outset.",
             "cta": "Explore public-sector delivery ↗"
           }
         ]
+      },
+      "closing": {
+        "headline": "Let’s put our experience behind your ambition.",
+        "body": "We start by understanding the opportunity you see and where you need a partner. Then we work out what a shared build could look like.",
+        "cta": "Start a conversation ↗"
       }
     },
     "partners": {

@@ -14,5 +14,5 @@ const routes = ['studio-origination', 'founder-in-residence', 'corporate-spinout
   <Section variant="sand" class="reference-section"><Services /></Section>
   <Section id="process" variant="dark" class="reference-section"><BuildProcess /></Section>
   <Section id="pathways" class="reference-section"><p class="reference-label mb-6">{copy.pathways.label}</p><h2 class="reference-h2">{copy.pathways.headline}</h2><div class="reference-rows">{copy.pathways.rows.map((row, i) => <article class="reference-simple-row"><span class="reference-label" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><h3>{row.title}</h3><div><p>{row.body}</p><a href={`/what-we-do/${routes[i]}`} class="editorial-link">{row.cta}</a></div></article>)}</div></Section>
-  <Closing />
+  <Closing {...copy.closing} />
 </BaseLayout>
