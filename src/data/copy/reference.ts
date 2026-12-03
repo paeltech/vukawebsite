@@ -2,7 +2,7 @@
 export const referenceCopy = {
   "home": {
     "hero": {
-      "eyebrow": "AFRICAN VENTURE STUDIO",
+      "eyebrow": "",
       "headline": "From bold ideas to scalable ventures.",
       "lead": "Grounded in East African experience, we co-build ventures designed to thrive where resources are limited and markets are demanding, combining local insight, technology, and hands-on execution.",
       "body": "",

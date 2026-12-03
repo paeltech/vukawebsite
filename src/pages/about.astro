@@ -1,19 +1,41 @@
 ---
-import LineIcon from '@/components/ui/LineIcon.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Section from '@/components/layout/Section.astro';
+import Container from '@/components/layout/Container.astro';
+import Button from '@/components/ui/Button.astro';
 import ReferenceHero from '@/components/reference/ReferenceHero.astro';
-import StudioFeature from '@/components/reference/StudioFeature.astro';
-import Closing from '@/components/reference/Closing.astro';
-import { referenceCopy } from '@/data/copy/reference';
+import { aboutPage as copy } from '@/data/copy/about';
 import { isAboutEnabled } from '@/config/site';
 if (!isAboutEnabled()) return Astro.redirect('/');
-const copy = referenceCopy.pages.studio;
 ---
-<BaseLayout title="Studio" description={copy.header.subcopy} class="reference-page">
-  <Section class="reference-page-intro"><ReferenceHero {...copy.header} /></Section>
-  <Section class="reference-section"><StudioFeature studioPage /></Section>
-  <Section variant="sand" class="reference-section"><div class="reference-editorial"><p class="reference-label">{copy.founder.label}</p><div><h2 class="reference-h2">{copy.founder.headline}</h2><p class="reference-term-body">{copy.founder.body}</p></div></div></Section>
-  <Section class="reference-section"><p class="reference-label mb-6">{copy.principles.label}</p><h2 class="reference-h2">{copy.principles.headline}</h2><div class="reference-rows">{copy.principles.rows.map((row, i) => <article class="reference-simple-row"><LineIcon name={(['discover', 'product', 'principle'] as const)[i]} class="reference-row-icon" /><h3>{row.title}</h3><div><p>{row.body}</p></div></article>)}</div></Section>
-  <Closing />
+<BaseLayout title="About Vuka" description={copy.header.body} class="reference-page">
+  <Section class="reference-page-intro"><ReferenceHero {...copy.header} secondary="Partner with us" secondaryHref="/investors" /></Section>
+  {copy.narrative.map((section, index) => <Section variant={index === 1 ? 'sand' : 'default'} class="reference-section">
+    <div class="reference-proposition"><div><p class="reference-label">{section.label}</p><h2 class="reference-h2">{section.headline}</h2></div><div class="reference-reading">{section.paragraphs.map(text => <p>{text}</p>)}</div></div>
+  </Section>)}
+  <Section id="efficiency" variant="sand" class="reference-section">
+    <p class="reference-label mb-6">{copy.efficiency.headline}</p>
+    <h2 class="reference-h2">{copy.efficiency.signature}</h2>
+    <div class="about-efficiency-grid">{copy.efficiency.models.map(model => <article>
+      <p class="reference-label">{model.label}</p><h3>{model.headline}</h3>
+      <ul>{model.items.map(item => <li>{item}</li>)}</ul>
+    </article>)}</div>
+    <div class="reference-reading about-efficiency-outcome"><p class="reference-lead">{copy.efficiency.outcome}</p><p>{copy.efficiency.body}</p></div>
+  </Section>
+  <Section class="reference-section"><div class="about-purpose-grid">{copy.purpose.map(item => <article class="reference-reading"><h2 class="reference-label">{item.label}</h2><p class="reference-lead">{item.body}</p></article>)}</div></Section>
+  <Section class="reference-section"><h2 class="reference-h2">{copy.principles.headline}</h2><div class="reference-rows">{copy.principles.rows.map((row, i) => <article class="reference-simple-row"><span class="reference-label" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><h3>{row.title}</h3><div><p>{row.body}</p></div></article>)}</div></Section>
+  <Section variant="sand" class="reference-section"><div class="reference-proposition"><div><p class="reference-label">{copy.foundation.label}</p><h2 class="reference-h2">{copy.foundation.headline}</h2></div><div class="reference-reading">{copy.foundation.paragraphs.map(text => <p>{text}</p>)}</div></div></Section>
+  <section class="reference-closing"><Container><div class="reference-closing-grid"><div><h2>{copy.closing.headline}</h2></div><div>{copy.closing.paragraphs.map(text => <p>{text}</p>)}<div class="reference-actions"><Button href="/work-with-us" variant="light" size="lg">Build with Vuka</Button><Button href="/investors" variant="light" size="lg">Partner with us</Button></div></div></div></Container></section>
 </BaseLayout>
+
+<style>
+  .about-efficiency-grid, .about-purpose-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 80px; }
+  .about-efficiency-grid { margin-top: 56px; }
+  .about-efficiency-grid article { border-top: 1px solid currentColor; padding-top: 24px; }
+  .about-efficiency-grid h3 { margin-block: 20px 28px; font-size: clamp(28px, 3vw, 40px); line-height: 1.2; letter-spacing: -.02em; }
+  .about-efficiency-grid ul { list-style: disc; padding-left: 20px; font-size: 18px; line-height: 1.75; }
+  .about-efficiency-grid li + li { margin-top: 12px; }
+  .about-efficiency-outcome { margin-top: 48px; }
+  @media (max-width: 1023px) { .about-efficiency-grid, .about-purpose-grid { gap: 40px; } }
+  @media (max-width: 767px) { .about-efficiency-grid, .about-purpose-grid { grid-template-columns: minmax(0, 1fr); } .about-efficiency-grid { margin-top: 32px; } }
+</style>

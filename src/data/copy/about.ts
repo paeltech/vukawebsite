@@ -1,5 +1,3 @@
-import type { CtaLink, PageHeader } from './types';
-
 export interface TeamMember {
   name: string;
   role: string;
@@ -15,80 +13,86 @@ export interface OperatingPrinciple {
 
 export const aboutPage = {
   header: {
-    eyebrow: 'About the studio',
-    headline: `Operators who stay\nin the room.`,
-    subcopy: `Vuka is an East African venture studio built by people
-who have spent a decade inside the ecosystem — not
-observing it from the outside. This page is who we are,
-how we work, and what we commit to.`,
-  } satisfies PageHeader,
-  story: `The studio exists because the same gap kept appearing.
-
-Founders with market knowledge and no co-founding infrastructure.
-Corporates with validated ideas that died in committee.
-Government agencies with mandates and no product capacity to
-execute them. Investors funding accelerators that polish founders
-and leave before the build phase ends.
-
-Vuka is the response: a venture studio that embeds operational
-depth inside ventures — product, engineering, go-to-market,
-regulatory navigation — and stays through the build phase.
-
-The founding argument is published. The methodology is defined.
-The first portfolio venture is operational. The team is growing
-into the studio the East African ecosystem has been missing.`,
-  principles: [
+    eyebrow: 'About Vuka',
+    headline: 'Talent is everywhere. Opportunity should be too.',
+    subcopy: 'We believe the ability to build a successful enterprise should not be determined by where someone is born, how much capital they have or the networks they can access.',
+    body: 'Vuka exists to democratize venture creation by making the knowledge, capabilities and resources required to build successful companies more accessible, efficient and repeatable.',
+    cta: 'Build with Vuka',
+  },
+  narrative: [
     {
-      title: 'Co-execution, not coaching',
-      body: `We do not run programmes that end before the product ships.
-We embed inside ventures with equity alignment and build until
-the company can stand alone.`,
-    },
-    {
-      title: 'Published arguments',
-      body: `Our operating thesis is public, specific, and subject to
-rebuttal. Named institutions. Named mechanisms. That is how
-we attract the founders, partners, and investors worth working with.`,
-    },
-    {
-      title: 'Stage honesty',
-      body: `We are at founding stage and we say so. We do not claim
-portfolio depth or team scale we have not earned. What we
-commit to is documented and verifiable.`,
-    },
-    {
-      title: 'East African operating reality',
-      body: `We build for SMS-first verification, mixed digital literacy,
-unreliable connectivity, and the regulatory relationships
-required to make services enforceable — not just visible.`,
-    },
-  ] satisfies OperatingPrinciple[],
-  team: [
-    {
-      name: 'Paul Mandele',
-      role: 'Founder · Venture Builder',
-      bio: `Paul has spent over a decade inside the East African startup
-ecosystem as an operator — co-founding companies, managing
-innovation hubs, running accelerator programmes, and building
-ventures inside corporations across Dar es Salaam, Nairobi, and Kampala.
-
-He currently leads venture building and business operations at
-Smart Foundry. Vuka is what a decade of watching the same gap
-appear — and knowing exactly what fills it — produces.`,
-      href: 'https://paulmandele.co',
-      credentials: [
-        'Smart Foundry',
-        '10+ years East Africa',
-        'Accelerator programmes',
-        'Innovation hubs',
-        'Corporate ventures',
-        'Published thought leadership',
+      label: 'Our conviction',
+      headline: 'Rethinking how ventures are built.',
+      paragraphs: [
+        'Africa does not lack entrepreneurial talent, ambition or problems worth solving. What remains scarce is the infrastructure that consistently turns these ingredients into sustainable enterprises.',
+        'Too often, founders are expected to independently assemble the expertise, technology, capital and operating capabilities needed to build a business. This fragmentation makes entrepreneurship unnecessarily expensive, slow and risky.',
+        'We believe there is a better way.',
+        'By institutionalizing operating experience, consolidating resources and building reusable systems, we can reduce the cost and complexity of venture creation while improving the conditions for success.',
       ],
     },
-  ] satisfies TeamMember[],
-  cta: {
-    headline: 'Ready to build with a studio that stays in the room?',
-    label: 'Work with us →',
-    href: '/work-with-us',
-  } satisfies CtaLink,
+    {
+      label: 'Who we are',
+      headline: 'An engine for venture creation.',
+      paragraphs: [
+        'Vuka Ventures is a venture development organization designed to systematically create and grow companies that solve meaningful problems and unlock economic opportunities.',
+        'We bring together entrepreneurial talent, experienced operators, institutional knowledge, technology and strategic partners within a shared venture-building infrastructure.',
+        'Rather than reinventing the process with every new company, we aim to compound knowledge, capabilities and resources across ventures, making each successive venture more informed and potentially more efficient to build.',
+        'We do not simply prepare founders to build. We build with them.',
+      ],
+    },
+    {
+      label: 'Built for market realities',
+      headline: 'Built efficiently. Designed to thrive.',
+      paragraphs: [
+        'We see resource constraints as design considerations that demand better innovation.',
+        'The markets we operate in require companies to deliver meaningful value at accessible price points, navigate infrastructure limitations and achieve sustainable economics without depending on abundant capital.',
+        'We build with these realities in mind from day one.',
+        'Our ambition is to create companies that are capital-efficient by design, operationally resilient and capable of scaling in markets where resources are limited but opportunities are abundant.',
+        'A business that can create exceptional value with fewer resources is better positioned to compete, adapt and endure.',
+      ],
+    },
+  ],
+  efficiency: {
+    headline: 'Efficiency at every level.',
+    signature: 'Build with less. Create more.',
+    models: [
+      { label: 'The engine', headline: 'Build with less.', items: ['Shared operating capabilities', 'Reusable technology', 'Institutional knowledge', 'Pooled expertise', 'Disciplined capital deployment'] },
+      { label: 'The ventures', headline: 'Create more with less.', items: ['Accessible products and services', 'Lean operating models', 'Sustainable unit economics', 'Resource-efficient innovation', 'Resilience in underserved markets'] },
+    ],
+    outcome: 'Greater economic value per resource invested.',
+    body: 'Our ambition: more viable enterprises. More economic opportunities. More sustainable impact.',
+  },
+  purpose: [
+    { label: 'Our mission', body: 'To expand economic opportunities by making venture creation more accessible, capital-efficient and repeatable, while building companies that deliver sustainable value in underserved markets.' },
+    { label: 'Our vision', body: 'A world where entrepreneurial potential is not limited by access to resources, and where emerging markets become engines of globally relevant innovation and shared prosperity.' },
+  ],
+  principles: {
+    headline: 'The principles behind everything we build.',
+    rows: [
+      { title: 'Execution over advice.', body: 'We embed practical expertise and operating capabilities into the venture-building process, working alongside founders to turn opportunities into functioning businesses.' },
+      { title: 'Efficiency by design.', body: 'We use shared technology, expertise, infrastructure and institutional knowledge to minimize unnecessary duplication, reduce venture creation costs and maximize the value of every resource deployed.' },
+      { title: 'Built for market realities.', body: 'We design business models, products and operations around the economic, infrastructural and behavioral realities of the markets we serve.' },
+      { title: 'Sustainability over dependency.', body: 'We prioritize viable business models, disciplined resource allocation and sustainable unit economics over growth that depends on continuous external funding.' },
+      { title: 'Knowledge that compounds.', body: 'Every venture can contribute to a growing institutional foundation of knowledge, technology, relationships and operating experience that strengthens future ventures.' },
+      { title: 'Economic opportunity at scale.', body: 'The value of entrepreneurship extends beyond individual founders. It creates employment, improves productivity, expands access to essential services and strengthens local economies.' },
+    ],
+  },
+  foundation: {
+    label: 'Our foundation',
+    headline: 'Experience turned into institutional capability.',
+    paragraphs: [
+      'Vuka is being established on the foundation of its founding team’s hands-on experience in entrepreneurship, technology development and venture building.',
+      'Founder Paul Mandele’s work spans company building, innovation hubs, accelerator programmes and corporate ventures across East Africa. That experience has taught us that entrepreneurial success should not depend solely on individual founders discovering everything for themselves.',
+      'We are translating these lessons into an institutional capability that can be shared, refined and deployed repeatedly, reducing the barriers between entrepreneurial ambition and successful enterprise creation.',
+      'Our goal is to build an institution that becomes increasingly effective at creating successful companies.',
+    ],
+  },
+  closing: {
+    headline: 'Building enterprises. Expanding possibilities.',
+    paragraphs: [
+      'We envision a future where more young people become creators of economic opportunities rather than simply seekers of them.',
+      'Where underserved markets are recognized as sources of innovation. And where limited resources do not limit the scale of what can be achieved.',
+      'We are building Vuka to help make that future possible.',
+    ],
+  },
 } as const;

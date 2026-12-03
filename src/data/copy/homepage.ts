@@ -1,7 +1,7 @@
 // Vuka homepage copy: market insight, shared execution, and ventures built for demanding conditions.
 export const homepageCopy = {
   "hero": {
-    "label": "AFRICAN VENTURE STUDIO",
+    "label": "",
     "headline": "From bold ideas to scalable ventures.",
     "highlight": "scalable",
     "rotatingWords": [

@@ -1,7 +1,7 @@
 ---
 import Button from '@/components/ui/Button.astro';
 interface Props {
-  eyebrow: string;
+  eyebrow?: string;
   headline: string;
   highlight?: string;
   rotatingWords?: readonly string[];
@@ -21,7 +21,7 @@ const accent = highlight ?? (!home && headline.includes('. ') ? headline.slice(h
 <header class:list={['reference-hero', home && 'reference-hero--home']}>
   {home && <img src="/assets/home-hero.png" width="1080" height="1350" fetchpriority="high" class="reference-hero-mark" alt="" aria-hidden="true" />}
   <div class="reference-hero-heading">
-    <p class="reference-label">{eyebrow}</p>
+    {eyebrow && <p class="reference-label">{eyebrow}</p>}
     <h1>{rotatingWords?.length && highlight && headline.includes(highlight) ? <>
       <span class="sr-only">{headline}</span>
       <span class="reference-typewriter-heading" aria-hidden="true">
